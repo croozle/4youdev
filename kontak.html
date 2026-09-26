@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak · 4youdev</title>
+  <meta name="description" content="Hubungi 4youdev via WhatsApp 0857-2978-4304 untuk konsultasi gratis pembuatan website dan aplikasi.">
+  <meta name="theme-color" content="#060a13">
+  <meta property="og:title" content="Kontak · 4youdev">
+  <meta property="og:description" content="Punya ide atau pertanyaan? Hubungi 4youdev via WhatsApp — respon cepat di jam kerja.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="kontak">
+
+  <!-- Sprite ikon -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="ic-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+    <symbol id="ic-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="ic-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="ic-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="ic-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 12v4"/></g></symbol>
+  </svg>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Beranda 4youdev">
+        <span class="brand-mark">4</span>
+        <span class="brand-name">4you<span class="grad-text">dev</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html" data-page="beranda">Beranda</a>
+        <a href="aplikasi.html" data-page="aplikasi">Aplikasi</a>
+        <a href="kontak.html" data-page="kontak">Kontak</a>
+        <a href="https://wa.me/6285729784304" class="mobile-only" data-wa="Halo 4youdev! Saya mau konsultasi pembuatan aplikasi/website.">
+          <svg class="i"><use href="#ic-wa"/></svg> Konsultasi Gratis
+        </a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya mau konsultasi pembuatan aplikasi/website.">
+        <svg class="i"><use href="#ic-wa"/></svg> Konsultasi Gratis
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Judul halaman -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Kontak</span>
+        <h1 class="reveal" style="--d:.08s">Mari <span class="grad-text">Terhubung</span></h1>
+        <p class="reveal" style="--d:.16s">
+          Punya ide atau pertanyaan? Hubungi kami — respon cepat di jam kerja,
+          dan konsultasi awal selalu gratis.
+        </p>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section-tight">
+      <div class="container contact-grid">
+        <div>
+          <div class="info-card wa-card reveal">
+            <span class="ic-icon">
+              <svg class="i" style="width:22px;height:22px"><use href="#ic-wa"/></svg>
+            </span>
+            <div>
+              <h3>WhatsApp — Respon Cepat</h3>
+              <span class="wa-number">0857-2978-4304</span>
+              <p>Klik tombol di bawah untuk chat langsung.</p>
+              <a class="btn btn-wa" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya mau bertanya.">
+                <svg class="i"><use href="#ic-wa"/></svg> Chat Sekarang
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card reveal" style="--d:.08s">
+            <span class="ic-icon">
+              <svg class="i" style="width:22px;height:22px"><use href="#ic-clock"/></svg>
+            </span>
+            <div>
+              <h3>Jam Operasional</h3>
+              <p>Senin – Sabtu, 08.00 – 21.00 WIB.<br>Pesan di luar jam kerja akan dibalas keesokan harinya.</p>
+            </div>
+          </div>
+
+          <div class="info-card reveal" style="--d:.16s">
+            <span class="ic-icon">
+              <svg class="i" style="width:22px;height:22px"><use href="#ic-pin"/></svg>
+            </span>
+            <div>
+              <h3>Lokasi</h3>
+              <p>Berbasis di Indonesia — melayani klien dari seluruh Indonesia secara remote.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-panel reveal" style="--d:.1s">
+          <h3>Ceritakan Kebutuhan Anda</h3>
+          <p>Isi formulir ini, lalu pesan akan terkirim otomatis lewat WhatsApp kami.</p>
+          <form id="waForm">
+            <div class="field">
+              <label for="fNama">Nama Lengkap</label>
+              <input type="text" id="fNama" name="nama" placeholder="Contoh: Budi Santoso" required>
+            </div>
+            <div class="field">
+              <label for="fJenis">Jenis Proyek</label>
+              <select id="fJenis" name="jenis">
+                <option>Website Company Profile</option>
+                <option>Toko Online / E-Commerce</option>
+                <option>Aplikasi Mobile</option>
+                <option>Sistem Informasi / Web App</option>
+                <option>UI/UX Design</option>
+                <option>Lainnya</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fPesan">Kebutuhan / Pesan</label>
+              <textarea id="fPesan" name="pesan" placeholder="Ceritakan singkat aplikasi atau website yang Anda butuhkan..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%">
+              <svg class="i"><use href="#ic-wa"/></svg> Kirim via WhatsApp
+            </button>
+            <p class="form-note">
+              <svg class="i"><use href="#ic-info"/></svg>
+              <span>Formulir ini akan membuka WhatsApp dengan pesan yang sudah terisi otomatis — Anda tinggal menekan kirim.</span>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Pertanyaan yang <span class="grad-text">Sering Diajukan</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Berapa biaya pembuatan website atau aplikasi?</summary>
+            <p>Biaya tergantung fitur yang dibutuhkan. Landing page mulai dari ratusan ribu, company profile dan toko online di kisaran jutaan, sedangkan aplikasi mobile disesuaikan dengan kompleksitasnya. Konsultasi awal gratis — ceritakan kebutuhan Anda, kami siapkan estimasi terbaik.</p>
+          </details>
+          <details>
+            <summary>Berapa lama waktu pengerjaannya?</summary>
+            <p>Landing page umumnya 3–7 hari, website company profile 1–2 minggu, dan aplikasi mobile sekitar 2–8 minggu tergantung jumlah fitur. Estimasi pasti diberikan sebelum proyek dimulai.</p>
+          </details>
+          <details>
+            <summary>Apakah bisa revisi jika hasilnya belum sesuai?</summary>
+            <p>Bisa. Desain akan disetujui lebih dulu sebelum masuk tahap koding, dan setiap tahap ada sesi revisi sesuai kesepakatan agar hasilnya sesuai harapan Anda.</p>
+          </details>
+          <details>
+            <summary>Apakah ada garansi setelah aplikasi selesai?</summary>
+            <p>Ada. Setiap proyek mendapat garansi perbaikan bug selama 3 bulan setelah rilis, plus opsi maintenance bulanan untuk update konten, backup, dan keamanan.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="f-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">4</span>
+            <span class="brand-name">4you<span class="grad-text">dev</span></span>
+          </a>
+          <p>Studio pengembangan website &amp; aplikasi yang berfokus pada solusi digital bermanfaat untuk Anda.</p>
+        </div>
+        <div class="f-col">
+          <h4>Navigasi</h4>
+          <a href="index.html">Beranda</a>
+          <a href="aplikasi.html">Aplikasi</a>
+          <a href="kontak.html">Kontak</a>
+        </div>
+        <div class="f-col">
+          <h4>Layanan</h4>
+          <a href="index.html#layanan">Website</a>
+          <a href="index.html#layanan">Aplikasi Mobile</a>
+          <a href="index.html#layanan">Sistem Informasi</a>
+          <a href="index.html#layanan">UI/UX Design</a>
+        </div>
+        <div class="f-col">
+          <h4>Kontak</h4>
+          <div class="f-contact-item">
+            <svg class="i"><use href="#ic-wa"/></svg>
+            <a href="https://wa.me/6285729784304" data-wa="Halo 4youdev!">0857-2978-4304</a>
+          </div>
+          <div class="f-contact-item">
+            <svg class="i"><use href="#ic-clock"/></svg>
+            <span>Senin – Sabtu, 08.00 – 21.00 WIB</span>
+          </div>
+          <div class="f-contact-item">
+            <svg class="i"><use href="#ic-pin"/></svg>
+            <span>Indonesia · Melayani Seluruh Indonesia</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 4youdev. Semua hak dilindungi.</span>
+        <span>Dibuat dengan ♥ di Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp mengambang -->
+  <a class="float-wa" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya mau bertanya." aria-label="Chat WhatsApp">
+    <svg class="i" style="width:28px;height:28px"><use href="#ic-wa"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
