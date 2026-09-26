@@ -1,0 +1,1867 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4youdev — Jasa Pembuatan Website &amp; Aplikasi</title>
+  <meta name="description" content="4youdev membantu UMKM, sekolah, dan perusahaan membangun website & aplikasi mobile yang modern, cepat, dan mudah digunakan. Konsultasi gratis via WhatsApp 0857-2978-4304.">
+  <meta name="theme-color" content="#060a13">
+  <meta property="og:title" content="4youdev — Jasa Pembuatan Website & Aplikasi">
+  <meta property="og:description" content="Wujudkan ide Anda menjadi aplikasi digital. Konsultasi gratis via WhatsApp 0857-2978-4304.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d5df6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='38' font-weight='800' fill='%23fff' text-anchor='middle'%3E4%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       4youdev — Profil & Portofolio (satu file)
+       ============================================================ */
+    :root {
+      --bg: #060a13;
+      --bg-soft: #0a1120;
+      --panel: rgba(148, 163, 184, 0.06);
+      --border: rgba(148, 163, 184, 0.14);
+      --text: #e8ecf6;
+      --muted: #98a5bc;
+      --a1: #6d5df6;
+      --a2: #22d3ee;
+      --grad: linear-gradient(135deg, #6d5df6 0%, #22d3ee 100%);
+      --wa: #22c15e;
+      --radius: 18px;
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.5);
+      --font: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --mono: 'JetBrains Mono', 'Fira Code', monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Latar belakang dekoratif */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(620px 420px at 12% -5%, rgba(109, 93, 246, 0.26), transparent 62%),
+        radial-gradient(720px 520px at 92% 2%, rgba(34, 211, 238, 0.14), transparent 62%),
+        radial-gradient(900px 620px at 50% 112%, rgba(109, 93, 246, 0.12), transparent 62%);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+      background-size: 46px 46px;
+      -webkit-mask-image: radial-gradient(ellipse 90% 55% at 50% 0%, #000 10%, transparent 72%);
+      mask-image: radial-gradient(ellipse 90% 55% at 50% 0%, #000 10%, transparent 72%);
+    }
+
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button { font-family: inherit; }
+    ::selection { background: rgba(109, 93, 246, 0.45); color: #fff; }
+
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #6d5df6, #22d3ee);
+      border-radius: 8px;
+      border: 2px solid var(--bg);
+    }
+
+    :focus-visible { outline: 2px solid var(--a2); outline-offset: 3px; border-radius: 6px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ---------- Utilitas ---------- */
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 92px 0; }
+    .section-tight { padding: 60px 0; }
+    section[id] { scroll-margin-top: 84px; }
+
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 54px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-top: 16px;
+      line-height: 1.25;
+    }
+    .section-head p { color: var(--muted); font-size: 16px; margin-top: 12px; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(109, 93, 246, 0.12);
+      border: 1px solid rgba(109, 93, 246, 0.35);
+      color: #c7d2fe;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+    }
+
+    .grad-text {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    .i { width: 20px; height: 20px; flex-shrink: 0; }
+
+    /* ---------- Tombol ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.97); }
+
+    .btn-primary {
+      background: var(--grad);
+      color: #fff;
+      box-shadow: 0 10px 28px rgba(109, 93, 246, 0.38);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(109, 93, 246, 0.5); }
+
+    .btn-ghost { background: transparent; border-color: var(--border); color: var(--text); }
+    .btn-ghost:hover {
+      border-color: rgba(34, 211, 238, 0.55);
+      background: rgba(34, 211, 238, 0.07);
+      transform: translateY(-2px);
+    }
+
+    .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 10px 26px rgba(34, 193, 94, 0.35); }
+    .btn-wa:hover { transform: translateY(-2px); background: #1eaf54; }
+
+    .btn-lg { padding: 15px 30px; font-size: 16px; }
+
+    /* ---------- Navbar ---------- */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 16px 0;
+      transition: padding 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+      border-bottom: 1px solid transparent;
+    }
+    .nav.scrolled {
+      padding: 10px 0;
+      background: rgba(6, 10, 19, 0.82);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom-color: rgba(148, 163, 184, 0.12);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+    .brand-mark {
+      width: 38px; height: 38px;
+      border-radius: 11px;
+      background: var(--grad);
+      color: #fff;
+      font-weight: 800;
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(109, 93, 246, 0.45);
+    }
+    .brand-name { font-weight: 800; font-size: 19px; color: #fff; letter-spacing: -0.2px; }
+    .nav-links { display: flex; align-items: center; gap: 6px; }
+    .nav-links a {
+      padding: 9px 16px;
+      border-radius: 999px;
+      color: #b6c2d6;
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+    .nav-links a:hover { color: #fff; background: rgba(255, 255, 255, 0.06); }
+    .nav-links a.active { color: #fff; background: rgba(109, 93, 246, 0.2); }
+    .nav-links .mobile-only { display: none; }
+
+    .nav-cta { padding: 11px 20px; font-size: 14px; }
+
+    .nav-burger {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      width: 42px; height: 42px;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      cursor: pointer;
+    }
+    .nav-burger span {
+      width: 18px; height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .nav-burger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-burger.active span:nth-child(2) { opacity: 0; }
+    .nav-burger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ---------- Hero ---------- */
+    .hero { padding: 175px 0 95px; position: relative; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 4.6vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -1.2px;
+      margin: 22px 0 18px;
+    }
+    .hero-sub { color: var(--muted); font-size: 17px; line-height: 1.75; max-width: 540px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 52px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .stat-num { font-size: clamp(1.7rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.5px; }
+    .stat-label { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+    /* Mockup HP */
+    .mockup-wrap { position: relative; display: flex; justify-content: center; }
+    .mockup-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 12% 8%;
+      background: radial-gradient(circle, rgba(109, 93, 246, 0.32), transparent 68%);
+      filter: blur(46px);
+      z-index: 0;
+    }
+    .phone {
+      position: relative;
+      z-index: 2;
+      width: 300px;
+      border-radius: 44px;
+      padding: 12px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.04));
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 42px 90px rgba(2, 6, 23, 0.65), 0 0 70px rgba(109, 93, 246, 0.22);
+    }
+    .phone::before {
+      content: "";
+      position: absolute;
+      top: 22px; left: 50%;
+      transform: translateX(-50%);
+      width: 92px; height: 22px;
+      border-radius: 999px;
+      background: #060a13;
+      z-index: 3;
+    }
+    .screen { border-radius: 34px; overflow: hidden; background: #0b1220; }
+    .screen-inner { padding: 16px 16px 22px; font-size: 13px; }
+    .statusbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #94a3b8;
+      margin: 8px 6px 16px;
+    }
+    .statusbar .sb-icons { display: flex; gap: 5px; }
+    .sb-dot { width: 5px; height: 5px; border-radius: 50%; background: #475569; }
+    .sb-dot.on { background: #22d3ee; }
+
+    .app-greet { margin: 0 4px 14px; }
+    .app-greet strong { font-size: 14.5px; font-weight: 700; display: block; }
+    .app-greet span { font-size: 11.5px; color: #8ea0b8; }
+
+    .app-balance {
+      border-radius: 16px;
+      padding: 15px 16px;
+      background: var(--grad);
+      color: #fff;
+      box-shadow: 0 14px 30px rgba(109, 93, 246, 0.35);
+    }
+    .ab-label { font-size: 10.5px; opacity: 0.85; letter-spacing: 0.4px; }
+    .ab-amount { font-size: 20px; font-weight: 800; margin-top: 3px; letter-spacing: -0.4px; }
+    .ab-chip {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 3px 9px;
+      font-size: 10px;
+      font-weight: 700;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .app-actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin-top: 14px; }
+    .action {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 4px 8px;
+      text-align: center;
+      font-size: 10px;
+      color: #9fb0c9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+    }
+    .action .i { width: 16px; height: 16px; color: #22d3ee; }
+
+    .tx-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #8ea0b8;
+      margin: 16px 4px 8px;
+    }
+    .tx {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 7px;
+    }
+    .tx-name { font-size: 12px; font-weight: 600; }
+    .tx-time { font-size: 10px; color: #7d8ca4; }
+    .tx-amount { font-size: 12px; font-weight: 700; color: #34d399; }
+
+    .chip-float {
+      position: absolute;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border-radius: 14px;
+      background: rgba(11, 17, 32, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 16px 36px rgba(2, 6, 23, 0.55);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      animation: float 5.5s ease-in-out infinite;
+    }
+    .chip-float .i { width: 16px; height: 16px; color: #22d3ee; }
+    .chip-float .i.gold { color: #fbbf24; }
+    .chip-float .i.green { color: #34d399; }
+    .chip-1 { top: 13%; left: -6%; }
+    .chip-2 { bottom: 24%; right: -8%; animation-delay: 1.4s; }
+    .chip-3 { bottom: -5%; left: 4%; animation-delay: 2.6s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-13px); }
+    }
+
+    /* ---------- Layanan ---------- */
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .service-card {
+      padding: 28px 26px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(109, 93, 246, 0.5);
+      box-shadow: var(--shadow);
+    }
+    .s-icon {
+      width: 50px; height: 50px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(109, 93, 246, 0.22), rgba(34, 211, 238, 0.16));
+      border: 1px solid rgba(109, 93, 246, 0.32);
+      color: #a5b4fc;
+      margin-bottom: 18px;
+    }
+    .s-icon .i { width: 23px; height: 23px; }
+    .service-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 9px; }
+    .service-card p { color: var(--muted); font-size: 14.5px; line-height: 1.7; }
+
+    /* ---------- Kenapa kami ---------- */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .why-grid h2 {
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin: 16px 0 10px;
+      line-height: 1.25;
+    }
+    .why-grid > div > p { color: var(--muted); margin-bottom: 12px; }
+    .check-list { list-style: none; margin-top: 10px; }
+    .check-list li {
+      display: flex;
+      gap: 14px;
+      padding: 15px 0;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.14);
+    }
+    .check-list li:last-child { border-bottom: none; }
+    .check-ic {
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      color: #22d3ee;
+    }
+    .check-ic .i { width: 13px; height: 13px; }
+    .check-list strong { display: block; font-size: 15.5px; font-weight: 700; margin-bottom: 2px; }
+    .check-list span { color: var(--muted); font-size: 14px; }
+
+    .code-window {
+      background: #0d1424;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .code-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 16px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+    .dot { width: 11px; height: 11px; border-radius: 50%; }
+    .dot-r { background: #ff5f57; }
+    .dot-y { background: #febc2e; }
+    .dot-g { background: #28c840; }
+    .code-file { margin-left: 8px; font-family: var(--mono); font-size: 12px; color: #7d8ca4; }
+    .code-body {
+      padding: 20px 22px 24px;
+      font-family: var(--mono);
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: #cbd5e1;
+      overflow-x: auto;
+    }
+    .tk-k { color: #c084fc; }
+    .tk-s { color: #34d399; }
+    .tk-f { color: #22d3ee; }
+    .tk-c { color: #64748b; font-style: italic; }
+    .tk-p { color: #94a3b8; }
+
+    /* ---------- Proses ---------- */
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .step {
+      position: relative;
+      padding: 26px 24px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .step:hover { transform: translateY(-4px); border-color: rgba(34, 211, 238, 0.45); }
+    .step-num {
+      width: 44px; height: 44px;
+      border-radius: 13px;
+      background: var(--grad);
+      color: #fff;
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 20px rgba(109, 93, 246, 0.35);
+    }
+    .step h3 { font-size: 16.5px; font-weight: 700; margin-bottom: 8px; }
+    .step p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+
+    /* ---------- Testimoni ---------- */
+    .t-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .t-card {
+      padding: 26px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .t-card:hover { transform: translateY(-4px); border-color: rgba(109, 93, 246, 0.45); }
+    .t-stars { color: #fbbf24; letter-spacing: 3px; font-size: 15px; margin-bottom: 13px; }
+    .t-quote { font-size: 14.5px; line-height: 1.75; color: #c8d2e4; }
+    .t-person { display: flex; align-items: center; gap: 12px; margin-top: 20px; }
+    .t-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: var(--grad);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .t-name { font-size: 14.5px; font-weight: 700; }
+    .t-role { font-size: 12.5px; color: var(--muted); }
+
+    /* ---------- CTA band ---------- */
+    .cta-band {
+      position: relative;
+      overflow: hidden;
+      border-radius: 26px;
+      padding: 58px 40px;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(109, 93, 246, 0.24), rgba(34, 211, 238, 0.13));
+      border: 1px solid rgba(109, 93, 246, 0.4);
+    }
+    .cta-band::before {
+      content: "";
+      position: absolute;
+      top: -60%; left: 50%;
+      transform: translateX(-50%);
+      width: 70%; height: 120%;
+      background: radial-gradient(ellipse, rgba(109, 93, 246, 0.3), transparent 65%);
+      pointer-events: none;
+    }
+    .cta-band h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      position: relative;
+    }
+    .cta-band p { color: #b9c4d8; margin: 14px auto 30px; max-width: 480px; position: relative; }
+    .cta-band .btn { position: relative; }
+
+    /* ---------- Filter & Portofolio ---------- */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    .filter-btn {
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .filter-btn:hover { color: #fff; border-color: rgba(109, 93, 246, 0.5); }
+    .filter-btn.active {
+      background: var(--grad);
+      border-color: transparent;
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(109, 93, 246, 0.35);
+    }
+
+    .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 26px 24px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(109, 93, 246, 0.5);
+      box-shadow: var(--shadow);
+    }
+    .project-card.hide { display: none; }
+    .pc-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .pc-icon {
+      width: 52px; height: 52px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(109, 93, 246, 0.22), rgba(34, 211, 238, 0.16));
+      border: 1px solid rgba(109, 93, 246, 0.32);
+      color: #a5b4fc;
+    }
+    .pc-icon .i { width: 24px; height: 24px; }
+    .pc-badge {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #67e8f9;
+      background: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      white-space: nowrap;
+    }
+    .project-card h3 { font-size: 18px; font-weight: 700; }
+    .project-card > p { color: var(--muted); font-size: 14.5px; line-height: 1.7; flex-grow: 1; }
+    .pc-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pc-tag {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: 7px;
+      background: rgba(148, 163, 184, 0.09);
+      border: 1px solid var(--border);
+      color: #9fb0c9;
+    }
+    .pc-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #67e8f9;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: 2px;
+    }
+    .pc-link .i { width: 16px; height: 16px; transition: transform 0.25s ease; }
+    .pc-link:hover .i { transform: translateX(4px); }
+
+    /* ---------- Kontak ---------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .info-card {
+      display: flex;
+      gap: 16px;
+      padding: 24px 22px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+      transition: border-color 0.3s ease;
+    }
+    .info-card:hover { border-color: rgba(109, 93, 246, 0.45); }
+    .info-card.wa-card {
+      border-color: rgba(34, 193, 94, 0.4);
+      background: linear-gradient(180deg, rgba(34, 193, 94, 0.09), rgba(255, 255, 255, 0.02));
+    }
+    .ic-icon {
+      width: 46px; height: 46px;
+      border-radius: 13px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(109, 93, 246, 0.22), rgba(34, 211, 238, 0.16));
+      border: 1px solid rgba(109, 93, 246, 0.3);
+      color: #a5b4fc;
+    }
+    .wa-card .ic-icon {
+      background: rgba(34, 193, 94, 0.15);
+      border-color: rgba(34, 193, 94, 0.45);
+      color: #4ade80;
+    }
+    .info-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+    .info-card p { color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .info-card .wa-number {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 17px;
+      font-weight: 600;
+      color: #fff;
+      margin: 4px 0 12px;
+    }
+    .info-card .btn { padding: 10px 20px; font-size: 14px; }
+
+    .form-panel {
+      padding: 30px 28px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+    }
+    .form-panel h3 { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
+    .form-panel > p { color: var(--muted); font-size: 14.5px; margin-bottom: 24px; }
+    .field { margin-bottom: 18px; }
+    .field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #c3cddd;
+      margin-bottom: 8px;
+    }
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: rgba(2, 6, 23, 0.5);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 13px 15px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 15px;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .field textarea { min-height: 120px; resize: vertical; }
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--a1);
+      box-shadow: 0 0 0 3px rgba(109, 93, 246, 0.18);
+    }
+    .field select {
+      -webkit-appearance: none;
+      appearance: none;
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2398a5bc' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      padding-right: 42px;
+      cursor: pointer;
+    }
+    .field select option { background: #0b1220; color: var(--text); }
+    .form-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .form-note .i { width: 15px; height: 15px; margin-top: 2px; color: #67e8f9; }
+
+    /* ---------- FAQ ---------- */
+    .faq { max-width: 760px; margin: 0 auto; }
+    .faq details {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 19px 23px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.015));
+      margin-bottom: 12px;
+      transition: border-color 0.25s ease;
+    }
+    .faq details[open] { border-color: rgba(109, 93, 246, 0.45); }
+    .faq summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 15.5px;
+      font-weight: 700;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after {
+      content: "+";
+      font-size: 22px;
+      font-weight: 400;
+      color: #67e8f9;
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq details p {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.75;
+    }
+
+    /* ---------- Footer ---------- */
+    .footer {
+      margin-top: 50px;
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+      background: linear-gradient(180deg, transparent, rgba(109, 93, 246, 0.06));
+      padding-top: 66px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1.3fr;
+      gap: 38px;
+      padding-bottom: 46px;
+    }
+    .f-brand p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.75;
+      margin-top: 14px;
+      max-width: 280px;
+    }
+    .f-col h4 {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      color: #dfe6f3;
+    }
+    .f-col a {
+      display: block;
+      color: var(--muted);
+      font-size: 14px;
+      text-decoration: none;
+      margin-bottom: 11px;
+      transition: color 0.2s ease;
+    }
+    .f-col a:hover { color: #67e8f9; }
+    .f-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    .f-contact-item .i { width: 16px; height: 16px; margin-top: 3px; color: #67e8f9; }
+    .f-contact-item a { color: inherit; text-decoration: none; }
+    .f-contact-item a:hover { color: #67e8f9; }
+    .footer-bottom {
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
+      padding: 20px 0 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* ---------- Tombol WhatsApp mengambang ---------- */
+    .float-wa {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 90;
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: var(--wa);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 32px rgba(34, 193, 94, 0.45);
+      transition: transform 0.25s ease;
+    }
+    .float-wa:hover { transform: scale(1.1); }
+    .float-wa::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid rgba(34, 193, 94, 0.65);
+      animation: pulse 2.2s ease-out infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    /* ---------- Animasi reveal ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--d, 0s);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ---------- Responsif ---------- */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 60px; }
+      .hero-sub { max-width: 620px; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: 1fr; gap: 44px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 880px) {
+      .nav-burger { display: flex; }
+      .nav-links {
+        position: fixed;
+        top: 72px;
+        left: 16px;
+        right: 16px;
+        z-index: 99;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 14px;
+        background: rgba(8, 13, 26, 0.96);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        -webkit-backdrop-filter: blur(16px);
+        backdrop-filter: blur(16px);
+        box-shadow: 0 26px 60px rgba(2, 6, 23, 0.65);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+      }
+      .nav-links.open { opacity: 1; visibility: visible; transform: translateY(0); }
+      .nav-links a { padding: 13px 15px; }
+      .nav-links .mobile-only {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        margin-top: 6px;
+        background: var(--wa);
+        color: #fff;
+        justify-content: center;
+        font-weight: 700;
+      }
+      .steps { grid-template-columns: repeat(2, 1fr); }
+      .t-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    }
+
+    @media (max-width: 640px) {
+      .section { padding: 68px 0; }
+      .hero { padding: 140px 0 70px; }
+      .services-grid, .projects-grid, .steps { grid-template-columns: 1fr; }
+      .nav-cta { display: none; }
+      .chip-1 { left: -2%; }
+      .chip-2 { right: -2%; }
+      .cta-band { padding: 44px 24px; }
+      .form-panel { padding: 24px 20px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+      .footer-bottom { justify-content: center; text-align: center; }
+      .float-wa { width: 52px; height: 52px; bottom: 18px; right: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sprite ikon -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="ic-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="ic-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="ic-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="ic-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="ic-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="ic-zap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="ic-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 12v4"/></g></symbol>
+  </svg>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda 4youdev">
+        <span class="brand-mark">4</span>
+        <span class="brand-name">4you<span class="grad-text">dev</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#beranda" data-spy="beranda">Beranda</a>
+        <a href="#aplikasi" data-spy="aplikasi">Aplikasi</a>
+        <a href="#kontak" data-spy="kontak">Kontak</a>
+        <a href="https://wa.me/6285729784304" class="mobile-only" data-wa="Halo 4youdev! Saya mau konsultasi pembuatan aplikasi/website.">
+          <svg class="i"><use href="#ic-wa"/></svg> Konsultasi Gratis
+        </a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya mau konsultasi pembuatan aplikasi/website.">
+        <svg class="i"><use href="#ic-wa"/></svg> Konsultasi Gratis
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ BERANDA / HERO ============ -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow reveal">Jasa Pembuatan Website &amp; Aplikasi</span>
+          <h1 class="reveal" style="--d:.08s">Wujudkan Ide Anda Menjadi <span class="grad-text">Aplikasi Digital</span></h1>
+          <p class="hero-sub reveal" style="--d:.16s">
+            4youdev membantu UMKM, sekolah, dan perusahaan membangun website
+            &amp; aplikasi mobile yang modern, cepat, dan mudah digunakan —
+            dari konsep, desain, hingga rilis.
+          </p>
+          <div class="hero-cta reveal" style="--d:.24s">
+            <a class="btn btn-primary btn-lg" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya mau konsultasi pembuatan aplikasi/website.">
+              <svg class="i"><use href="#ic-wa"/></svg> Konsultasi Gratis
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#aplikasi">
+              Lihat Aplikasi <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </div>
+          <div class="hero-stats reveal" style="--d:.32s">
+            <div class="stat">
+              <div class="stat-num grad-text" data-count="25" data-suffix="+">0</div>
+              <div class="stat-label">Proyek Selesai</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num grad-text" data-count="18" data-suffix="+">0</div>
+              <div class="stat-label">Klien Puas</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num grad-text" data-count="3" data-suffix="+">0</div>
+              <div class="stat-label">Tahun Pengalaman</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num grad-text">24/7</div>
+              <div class="stat-label">Support Siaga</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mockup HP -->
+        <div class="mockup-wrap reveal" style="--d:.2s">
+          <div class="phone">
+            <div class="screen">
+              <div class="screen-inner">
+                <div class="statusbar">
+                  <span>09.41</span>
+                  <span class="sb-icons">
+                    <span class="sb-dot on"></span><span class="sb-dot on"></span><span class="sb-dot"></span>
+                  </span>
+                </div>
+                <div class="app-greet">
+                  <strong>Halo, Andi 👋</strong>
+                  <span>Selamat datang kembali</span>
+                </div>
+                <div class="app-balance">
+                  <div class="ab-label">TOTAL PENJUALAN HARI INI</div>
+                  <div class="ab-amount">Rp 2.450.000</div>
+                  <span class="ab-chip">▲ 12% dari minggu lalu</span>
+                </div>
+                <div class="app-actions">
+                  <div class="action">
+                    <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    Kasir
+                  </div>
+                  <div class="action">
+                    <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+                    Stok
+                  </div>
+                  <div class="action">
+                    <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+                    Laporan
+                  </div>
+                  <div class="action">
+                    <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    Pelanggan
+                  </div>
+                </div>
+                <div class="tx-title">Transaksi Terbaru</div>
+                <div class="tx">
+                  <div><div class="tx-name">Penjualan #1246</div><div class="tx-time">09.12</div></div>
+                  <div class="tx-amount">+Rp 150.000</div>
+                </div>
+                <div class="tx">
+                  <div><div class="tx-name">Penjualan #1245</div><div class="tx-time">08.47</div></div>
+                  <div class="tx-amount">+Rp 89.000</div>
+                </div>
+                <div class="tx">
+                  <div><div class="tx-name">Penjualan #1244</div><div class="tx-time">08.20</div></div>
+                  <div class="tx-amount">+Rp 215.000</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="chip-float chip-1">
+            <svg class="i"><use href="#ic-zap"/></svg> Cepat &amp; Ringan
+          </div>
+          <div class="chip-float chip-2">
+            <svg class="i green"><use href="#ic-shield"/></svg> Aman &amp; Terpercaya
+          </div>
+          <div class="chip-float chip-3">
+            <svg class="i gold"><use href="#ic-star"/></svg> 4.9 Rating Klien
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAYANAN ============ -->
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Layanan</span>
+          <h2>Apa yang Bisa Kami <span class="grad-text">Bangun</span>?</h2>
+          <p>Solusi digital end-to-end yang disesuaikan dengan kebutuhan dan anggaran Anda.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="s-icon">
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Website Company Profile</h3>
+            <p>Website profesional yang membangun kepercayaan pelanggan dan membuat bisnis Anda mudah ditemukan di Google.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.08s">
+            <div class="s-icon">
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <h3>Toko Online / E-Commerce</h3>
+            <p>Jualan online dengan keranjang belanja, pembayaran otomatis, dan ongkir yang terhitung sendiri.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.16s">
+            <div class="s-icon">
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+            </div>
+            <h3>Aplikasi Mobile Android &amp; iOS</h3>
+            <p>Aplikasi mobile yang dibangun dengan Flutter — satu kode untuk Android dan iOS, hemat biaya.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.24s">
+            <div class="s-icon">
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></svg>
+            </div>
+            <h3>Sistem Informasi / Web App</h3>
+            <p>Absensi karyawan, inventori, akademik sekolah, kasir — sistem yang mengotomatiskan pekerjaan manual Anda.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.32s">
+            <div class="s-icon">
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>Desain antarmuka yang modern dan mudah dipakai — dari wireframe sampai prototype yang bisa dicoba.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.4s">
+            <div class="s-icon">
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Maintenance &amp; Support</h3>
+            <p>Update konten, backup rutin, dan perbaikan bug agar aplikasi Anda selalu prima setelah diluncurkan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KENAPA 4YOUDEV ============ -->
+    <section class="section" id="keunggulan">
+      <div class="container why-grid">
+        <div class="reveal">
+          <span class="eyebrow">Kenapa 4youdev</span>
+          <h2>Bukan Sekadar Jasa, Tapi <span class="grad-text">Mitra Digital</span> Anda</h2>
+          <p>Kami percaya proyek yang sukses dimulai dari komunikasi yang jelas dan hasil yang bisa dipertanggungjawabkan.</p>
+          <ul class="check-list">
+            <li>
+              <span class="check-ic"><svg class="i"><use href="#ic-check"/></svg></span>
+              <div>
+                <strong>Harga Transparan</strong>
+                <span>Estimasi biaya jelas di awal, tanpa biaya tersembunyi di tengah jalan.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-ic"><svg class="i"><use href="#ic-check"/></svg></span>
+              <div>
+                <strong>Progres Bisa Dipantau</strong>
+                <span>Demo berkala setiap minggu agar Anda selalu tahu perkembangan proyek.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-ic"><svg class="i"><use href="#ic-check"/></svg></span>
+              <div>
+                <strong>Kode Rapi &amp; Dokumentasi</strong>
+                <span>Aplikasi mudah dirawat dan dikembangkan oleh siapa pun di kemudian hari.</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-ic"><svg class="i"><use href="#ic-check"/></svg></span>
+              <div>
+                <strong>Garansi Perbaikan Bug</strong>
+                <span>Garansi 3 bulan setelah rilis, plus opsi maintenance bulanan.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal" style="--d:.15s">
+          <div class="code-window">
+            <div class="code-head">
+              <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+              <span class="code-file">proyek-anda.js</span>
+            </div>
+            <div class="code-body">
+<span><span class="tk-k">const</span> proyek <span class="tk-p">=</span> <span class="tk-k">await</span> <span class="tk-f">fourYouDev</span><span class="tk-p">.</span><span class="tk-f">bangun</span><span class="tk-p">({</span></span>
+<span>  kebutuhan<span class="tk-p">:</span> <span class="tk-s">"aplikasi kasir toko"</span><span class="tk-p">,</span></span>
+<span>  platform<span class="tk-p">:</span> <span class="tk-p">[</span><span class="tk-s">"android"</span><span class="tk-p">,</span> <span class="tk-s">"web"</span><span class="tk-p">],</span></span>
+<span>  desain<span class="tk-p">:</span> <span class="tk-s">"modern &amp; responsif"</span><span class="tk-p">,</span></span>
+<span>  deadline<span class="tk-p">:</span> <span class="tk-s">"14 hari"</span><span class="tk-p">,</span></span>
+<span><span class="tk-p">});</span></span>
+<span>&nbsp;</span>
+<span><span class="tk-c">// ✓ Rilis tepat waktu, klien puas</span></span>
+<span>proyek<span class="tk-p">.</span><span class="tk-f">status</span><span class="tk-p">;</span> <span class="tk-c">// "sukses 🎉"</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROSES ============ -->
+    <section class="section" id="proses">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Alur Kerja</span>
+          <h2>Proses yang Jelas &amp; <span class="grad-text">Transparan</span></h2>
+          <p>Empat langkah sederhana dari ide sampai aplikasi siap dipakai.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-num">01</div>
+            <h3>Konsultasi &amp; Riset</h3>
+            <p>Diskusikan kebutuhan Anda secara gratis. Kami bantu merumuskan solusi dan estimasi terbaik.</p>
+          </div>
+          <div class="step reveal" style="--d:.08s">
+            <div class="step-num">02</div>
+            <h3>Desain UI/UX</h3>
+            <p>Mockup desain dibuat lebih dulu, jadi Anda bisa melihat tampilan aplikasi sebelum dikoding.</p>
+          </div>
+          <div class="step reveal" style="--d:.16s">
+            <div class="step-num">03</div>
+            <h3>Pengembangan</h3>
+            <p>Progres dilaporkan berkala lengkap dengan demo yang bisa langsung Anda coba sendiri.</p>
+          </div>
+          <div class="step reveal" style="--d:.24s">
+            <div class="step-num">04</div>
+            <h3>Rilis &amp; Support</h3>
+            <p>Deploy ke server, pelatihan singkat penggunaan, dan garansi perbaikan bug hingga 3 bulan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ APLIKASI / PORTOFOLIO ============ -->
+    <section class="section" id="aplikasi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Portofolio</span>
+          <h2>Aplikasi <span class="grad-text">Kami</span></h2>
+          <p>
+            Kumpulan proyek yang telah kami bangun untuk klien di berbagai bidang —
+            dari UMKM, sekolah, hingga klinik. Klik "Tanya aplikasi ini" untuk melihat demo.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter kategori aplikasi">
+          <button class="filter-btn active" data-filter="all" type="button">Semua</button>
+          <button class="filter-btn" data-filter="web" type="button">Website</button>
+          <button class="filter-btn" data-filter="mobile" type="button">Mobile</button>
+          <button class="filter-btn" data-filter="desktop" type="button">Desktop</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1 -->
+          <article class="project-card reveal" data-cat="mobile">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              </span>
+              <span class="pc-badge">Mobile</span>
+            </div>
+            <h3>KasirKu</h3>
+            <p>Aplikasi kasir &amp; manajemen toko: transaksi cepat, laporan harian otomatis, dan manajemen stok dalam satu genggaman.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Flutter</span><span class="pc-tag">Firebase</span><span class="pc-tag">GetX</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi KasirKu di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 2 -->
+          <article class="project-card reveal" data-cat="web" style="--d:.06s">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </span>
+              <span class="pc-badge">Website</span>
+            </div>
+            <h3>TokoMaya</h3>
+            <p>Toko online untuk UMKM dengan keranjang belanja, pembayaran otomatis, dan ongkir yang terhitung sendiri.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Laravel</span><span class="pc-tag">MySQL</span><span class="pc-tag">Tailwind</span><span class="pc-tag">Midtrans</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi TokoMaya di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 3 -->
+          <article class="project-card reveal" data-cat="web" style="--d:.12s">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 9-10-5L2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg>
+              </span>
+              <span class="pc-badge">Website</span>
+            </div>
+            <h3>SIMAK Sekolah</h3>
+            <p>Sistem informasi akademik: PPDB online, kelola nilai, jadwal pelajaran, dan rapor digital untuk sekolah.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">PHP</span><span class="pc-tag">CodeIgniter</span><span class="pc-tag">MySQL</span><span class="pc-tag">Bootstrap</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi SIMAK Sekolah di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 4 -->
+          <article class="project-card reveal" data-cat="mobile">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69 6.34 8.35a8 8 0 1 0 11.32 0L12 2.69z"/></svg>
+              </span>
+              <span class="pc-badge">Mobile</span>
+            </div>
+            <h3>LaundryPro</h3>
+            <p>Manajemen laundry: catat order pelanggan, pantau status cucian, dan kirim notifikasi WhatsApp otomatis.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Flutter</span><span class="pc-tag">Laravel</span><span class="pc-tag">MySQL</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi LaundryPro di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 5 -->
+          <article class="project-card reveal" data-cat="mobile" style="--d:.06s">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span class="pc-badge">Mobile</span>
+            </div>
+            <h3>PresensiKu</h3>
+            <p>Absensi karyawan berbasis GPS &amp; selfie, lengkap dengan rekap kehadiran otomatis untuk payroll.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Kotlin</span><span class="pc-tag">Firebase</span><span class="pc-tag">Maps API</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi PresensiKu di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 6 -->
+          <article class="project-card reveal" data-cat="web" style="--d:.12s">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+              </span>
+              <span class="pc-badge">Website</span>
+            </div>
+            <h3>RestoOrder</h3>
+            <p>Sistem pemesanan restoran dengan menu QR code dan dashboard dapur yang update secara realtime.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Node.js</span><span class="pc-tag">Express</span><span class="pc-tag">Socket.io</span><span class="pc-tag">MongoDB</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi RestoOrder di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 7 -->
+          <article class="project-card reveal" data-cat="web">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </span>
+              <span class="pc-badge">Website</span>
+            </div>
+            <h3>Klinik Sehat</h3>
+            <p>Pendaftaran pasien online, jadwal dokter, dan rekam medis digital untuk klinik &amp; praktik mandiri.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Laravel</span><span class="pc-tag">Vue.js</span><span class="pc-tag">MySQL</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi Klinik Sehat di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 8 -->
+          <article class="project-card reveal" data-cat="desktop" style="--d:.06s">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </span>
+              <span class="pc-badge">Desktop</span>
+            </div>
+            <h3>PosKasir Desktop</h3>
+            <p>Aplikasi kasir offline-first untuk minimarket — transaksi tetap berjalan meski koneksi internet terputus.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Electron</span><span class="pc-tag">React</span><span class="pc-tag">SQLite</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi PosKasir Desktop di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+
+          <!-- 9 -->
+          <article class="project-card reveal" data-cat="desktop" style="--d:.12s">
+            <div class="pc-top">
+              <span class="pc-icon">
+                <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+              </span>
+              <span class="pc-badge">Desktop</span>
+            </div>
+            <h3>GudangIn</h3>
+            <p>Manajemen inventori gudang: catat barang masuk/keluar, stok minimum, dan cetak label barcode.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Electron</span><span class="pc-tag">React</span><span class="pc-tag">MySQL</span>
+            </div>
+            <a class="pc-link" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya tertarik dengan aplikasi GudangIn di portofolio Anda. Boleh minta info &amp; demo?">
+              Tanya aplikasi ini <svg class="i"><use href="#ic-arrow"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONI ============ -->
+    <section class="section" id="testimoni">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Testimoni</span>
+          <h2>Kata <span class="grad-text">Mereka</span></h2>
+          <p>Kepercayaan klien adalah prioritas kami.</p>
+        </div>
+        <div class="t-grid">
+          <div class="t-card reveal">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Aplikasi kasirnya stabil dan gampang dipakai karyawan. Omzet toko sekarang jauh lebih terpantau rapi."</p>
+            <div class="t-person">
+              <span class="t-avatar">BS</span>
+              <div>
+                <div class="t-name">Budi Santoso</div>
+                <div class="t-role">Pemilik Toko Sembako Berkah</div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card reveal" style="--d:.1s">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Website sekolah kami jadi modern, dan pendaftaran PPDB online berjalan lancar tanpa hambatan. Kerjanya cepat dan komunikatif."</p>
+            <div class="t-person">
+              <span class="t-avatar">SR</span>
+              <div>
+                <div class="t-name">Siti Rahma</div>
+                <div class="t-role">Staff TU SMK Nusantara</div>
+              </div>
+            </div>
+          </div>
+          <div class="t-card reveal" style="--d:.2s">
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Responsif, teliti, dan hasilnya melebihi ekspektasi. Sistem laundry kami sekarang otomatis kirim notifikasi WhatsApp ke pelanggan."</p>
+            <div class="t-person">
+              <span class="t-avatar">AP</span>
+              <div>
+                <div class="t-name">Andi Pratama</div>
+                <div class="t-role">Pemilik Laundry Bersih Ceria</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK ============ -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Kontak</span>
+          <h2>Mari <span class="grad-text">Terhubung</span></h2>
+          <p>Punya ide atau pertanyaan? Hubungi kami — respon cepat di jam kerja, dan konsultasi awal selalu gratis.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="info-card wa-card reveal">
+              <span class="ic-icon">
+                <svg class="i" style="width:22px;height:22px"><use href="#ic-wa"/></svg>
+              </span>
+              <div>
+                <h3>WhatsApp — Respon Cepat</h3>
+                <span class="wa-number">0857-2978-4304</span>
+                <p>Klik tombol di bawah untuk chat langsung.</p>
+                <a class="btn btn-wa" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya mau bertanya.">
+                  <svg class="i"><use href="#ic-wa"/></svg> Chat Sekarang
+                </a>
+              </div>
+            </div>
+
+            <div class="info-card reveal" style="--d:.08s">
+              <span class="ic-icon">
+                <svg class="i" style="width:22px;height:22px"><use href="#ic-clock"/></svg>
+              </span>
+              <div>
+                <h3>Jam Operasional</h3>
+                <p>Senin – Sabtu, 08.00 – 21.00 WIB.<br>Pesan di luar jam kerja akan dibalas keesokan harinya.</p>
+              </div>
+            </div>
+
+            <div class="info-card reveal" style="--d:.16s">
+              <span class="ic-icon">
+                <svg class="i" style="width:22px;height:22px"><use href="#ic-pin"/></svg>
+              </span>
+              <div>
+                <h3>Lokasi</h3>
+                <p>Berbasis di Indonesia — melayani klien dari seluruh Indonesia secara remote.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-panel reveal" style="--d:.1s">
+            <h3>Ceritakan Kebutuhan Anda</h3>
+            <p>Isi formulir ini, lalu pesan akan terkirim otomatis lewat WhatsApp kami.</p>
+            <form id="waForm">
+              <div class="field">
+                <label for="fNama">Nama Lengkap</label>
+                <input type="text" id="fNama" name="nama" placeholder="Contoh: Budi Santoso" required>
+              </div>
+              <div class="field">
+                <label for="fJenis">Jenis Proyek</label>
+                <select id="fJenis" name="jenis">
+                  <option>Website Company Profile</option>
+                  <option>Toko Online / E-Commerce</option>
+                  <option>Aplikasi Mobile</option>
+                  <option>Sistem Informasi / Web App</option>
+                  <option>UI/UX Design</option>
+                  <option>Lainnya</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fPesan">Kebutuhan / Pesan</label>
+                <textarea id="fPesan" name="pesan" placeholder="Ceritakan singkat aplikasi atau website yang Anda butuhkan..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%">
+                <svg class="i"><use href="#ic-wa"/></svg> Kirim via WhatsApp
+              </button>
+              <p class="form-note">
+                <svg class="i"><use href="#ic-info"/></svg>
+                <span>Formulir ini akan membuka WhatsApp dengan pesan yang sudah terisi otomatis — Anda tinggal menekan kirim.</span>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section-tight" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Pertanyaan yang <span class="grad-text">Sering Diajukan</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Berapa biaya pembuatan website atau aplikasi?</summary>
+            <p>Biaya tergantung fitur yang dibutuhkan. Landing page mulai dari ratusan ribu, company profile dan toko online di kisaran jutaan, sedangkan aplikasi mobile disesuaikan dengan kompleksitasnya. Konsultasi awal gratis — ceritakan kebutuhan Anda, kami siapkan estimasi terbaik.</p>
+          </details>
+          <details>
+            <summary>Berapa lama waktu pengerjaannya?</summary>
+            <p>Landing page umumnya 3–7 hari, website company profile 1–2 minggu, dan aplikasi mobile sekitar 2–8 minggu tergantung jumlah fitur. Estimasi pasti diberikan sebelum proyek dimulai.</p>
+          </details>
+          <details>
+            <summary>Apakah bisa revisi jika hasilnya belum sesuai?</summary>
+            <p>Bisa. Desain akan disetujui lebih dulu sebelum masuk tahap koding, dan setiap tahap ada sesi revisi sesuai kesepakatan agar hasilnya sesuai harapan Anda.</p>
+          </details>
+          <details>
+            <summary>Apakah ada garansi setelah aplikasi selesai?</summary>
+            <p>Ada. Setiap proyek mendapat garansi perbaikan bug selama 3 bulan setelah rilis, plus opsi maintenance bulanan untuk update konten, backup, dan keamanan.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Punya Ide Proyek? Mari <span class="grad-text">Wujudkan Bersama</span></h2>
+          <p>Ceritakan kebutuhan Anda — konsultasi gratis, tanpa komitmen apa pun.</p>
+          <a class="btn btn-primary btn-lg" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya punya ide proyek dan mau diskusi lebih lanjut.">
+            <svg class="i"><use href="#ic-wa"/></svg> Diskusikan Proyek Anda
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="f-brand">
+          <a href="#beranda" class="brand">
+            <span class="brand-mark">4</span>
+            <span class="brand-name">4you<span class="grad-text">dev</span></span>
+          </a>
+          <p>Studio pengembangan website &amp; aplikasi yang berfokus pada solusi digital bermanfaat untuk Anda.</p>
+        </div>
+        <div class="f-col">
+          <h4>Navigasi</h4>
+          <a href="#beranda">Beranda</a>
+          <a href="#aplikasi">Aplikasi</a>
+          <a href="#kontak">Kontak</a>
+        </div>
+        <div class="f-col">
+          <h4>Layanan</h4>
+          <a href="#layanan">Website</a>
+          <a href="#layanan">Aplikasi Mobile</a>
+          <a href="#layanan">Sistem Informasi</a>
+          <a href="#layanan">UI/UX Design</a>
+        </div>
+        <div class="f-col">
+          <h4>Kontak</h4>
+          <div class="f-contact-item">
+            <svg class="i"><use href="#ic-wa"/></svg>
+            <a href="https://wa.me/6285729784304" data-wa="Halo 4youdev!">0857-2978-4304</a>
+          </div>
+          <div class="f-contact-item">
+            <svg class="i"><use href="#ic-clock"/></svg>
+            <span>Senin – Sabtu, 08.00 – 21.00 WIB</span>
+          </div>
+          <div class="f-contact-item">
+            <svg class="i"><use href="#ic-pin"/></svg>
+            <span>Indonesia · Melayani Seluruh Indonesia</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 4youdev. Semua hak dilindungi.</span>
+        <span>Dibuat dengan ♥ di Indonesia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp mengambang -->
+  <a class="float-wa" href="https://wa.me/6285729784304" data-wa="Halo 4youdev! Saya mau bertanya." aria-label="Chat WhatsApp">
+    <svg class="i" style="width:28px;height:28px"><use href="#ic-wa"/></svg>
+  </a>
+
+  <script>
+    /* ============================================================
+       4youdev — Script (satu file)
+       ============================================================ */
+    (function () {
+      'use strict';
+
+      // Nomor WhatsApp tujuan (format internasional tanpa tanda +)
+      var WA_NUMBER = '6285729784304';
+
+      /* Tahun otomatis di footer */
+      document.querySelectorAll('[data-year]').forEach(function (el) {
+        el.textContent = new Date().getFullYear();
+      });
+
+      /* Menu mobile */
+      var burger = document.getElementById('navBurger');
+      var links = document.getElementById('navLinks');
+      if (burger && links) {
+        burger.addEventListener('click', function () {
+          var open = links.classList.toggle('open');
+          burger.classList.toggle('active', open);
+          burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        links.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            links.classList.remove('open');
+            burger.classList.remove('active');
+            burger.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      /* Bayangan navbar saat digulir */
+      var nav = document.querySelector('.nav');
+      function onScroll() {
+        if (nav) nav.classList.toggle('scrolled', window.scrollY > 10);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* Semua tautan [data-wa] otomatis diarahkan ke WhatsApp dengan pesan */
+      document.querySelectorAll('[data-wa]').forEach(function (el) {
+        var text = el.getAttribute('data-wa');
+        el.href = text
+          ? 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text)
+          : 'https://wa.me/' + WA_NUMBER;
+        el.target = '_blank';
+        el.rel = 'noopener';
+      });
+
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* Animasi muncul saat digulir */
+      var revealEls = document.querySelectorAll('.reveal');
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('visible'); });
+      } else {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.classList.add('visible');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(function (el) { io.observe(el); });
+      }
+
+      /* Angka statistik berjalan */
+      var counters = document.querySelectorAll('[data-count]');
+      function animateCount(el) {
+        var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+        var suffix = el.getAttribute('data-suffix') || '';
+        if (reduceMotion) {
+          el.textContent = target + suffix;
+          return;
+        }
+        var duration = 1400;
+        var start = null;
+        function step(ts) {
+          if (!start) start = ts;
+          var p = Math.min((ts - start) / duration, 1);
+          var eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        var cio = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              animateCount(e.target);
+              cio.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.5 });
+        counters.forEach(function (el) { cio.observe(el); });
+      } else {
+        counters.forEach(animateCount);
+      }
+
+      /* Scrollspy — menu aktif mengikuti posisi gulir */
+      var spyLinks = document.querySelectorAll('.nav-links a[data-spy]');
+      var spySections = [];
+      spyLinks.forEach(function (a) {
+        var sec = document.getElementById(a.getAttribute('data-spy'));
+        if (sec) spySections.push({ id: a.getAttribute('data-spy'), el: sec });
+      });
+      function updateSpy() {
+        var pos = window.scrollY + 140;
+        var current = spySections.length ? spySections[0].id : null;
+        spySections.forEach(function (s) {
+          if (s.el.offsetTop <= pos) current = s.id;
+        });
+        spyLinks.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('data-spy') === current);
+        });
+      }
+      if (spySections.length) {
+        window.addEventListener('scroll', updateSpy, { passive: true });
+        window.addEventListener('resize', updateSpy);
+        updateSpy();
+      }
+
+      /* Filter portofolio */
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var projectCards = document.querySelectorAll('.project-card');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var f = btn.getAttribute('data-filter');
+          projectCards.forEach(function (card) {
+            var show = f === 'all' || card.getAttribute('data-cat') === f;
+            card.classList.toggle('hide', !show);
+          });
+        });
+      });
+
+      /* Formulir kontak -> kirim via WhatsApp */
+      var form = document.getElementById('waForm');
+      if (form) {
+        form.addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          var nama = document.getElementById('fNama');
+          var jenis = document.getElementById('fJenis');
+          var pesan = document.getElementById('fPesan');
+          var text =
+            'Halo 4youdev! Saya ' + (nama && nama.value ? nama.value.trim() : '-') + '.\n' +
+            'Kebutuhan: ' + (jenis && jenis.value ? jenis.value : 'Lainnya') + '\n' +
+            (pesan && pesan.value.trim() ? 'Pesan: ' + pesan.value.trim() : '');
+          window.open(
+            'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text),
+            '_blank',
+            'noopener'
+          );
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
